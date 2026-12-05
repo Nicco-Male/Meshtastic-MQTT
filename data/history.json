@@ -139,6 +139,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 2
+    },
+    {
+      "date": "2026-12-05",
+      "status": "IDLE",
+      "mesh_messages": 0
     }
   ],
   "south-carolina": [
@@ -281,6 +286,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 2
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 5
     }
   ],
   "chicago": [
@@ -423,6 +433,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 8
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 1
     }
   ],
   "poland-loranet": [
@@ -565,6 +580,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 269
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 309
     }
   ],
   "czech": [
@@ -707,6 +727,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 1
+    },
+    {
+      "date": "2026-12-05",
+      "status": "IDLE",
+      "mesh_messages": 0
     }
   ],
   "germany-sh": [
@@ -849,6 +874,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 8
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 6
     }
   ],
   "st-louis": [
@@ -989,6 +1019,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 2
+    },
+    {
+      "date": "2026-12-05",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 2
     }
@@ -1133,6 +1168,11 @@
       "date": "2026-12-04",
       "status": "IDLE",
       "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "status": "IDLE",
+      "mesh_messages": 0
     }
   ],
   "ctmesh": [
@@ -1273,6 +1313,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "IDLE",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "IDLE",
       "mesh_messages": 0
     }
@@ -1417,6 +1462,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 4
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 3
     }
   ],
   "germany-nrw": [
@@ -1559,6 +1609,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 1
+    },
+    {
+      "date": "2026-12-05",
+      "status": "IDLE",
+      "mesh_messages": 0
     }
   ],
   "galicia": [
@@ -1701,6 +1756,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 6
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 4
     }
   ],
   "bulgaria-motaba": [
@@ -1843,6 +1903,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 1
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 5
     }
   ],
   "spain": [
@@ -1983,6 +2048,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "AUTH_REJECTED",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "AUTH_REJECTED",
       "mesh_messages": 0
     }
@@ -2127,6 +2197,11 @@
       "date": "2026-12-04",
       "status": "TCP_TIMEOUT",
       "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "status": "TCP_TIMEOUT",
+      "mesh_messages": 0
     }
   ],
   "portugal": [
@@ -2267,6 +2342,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "AUTH_REJECTED",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "AUTH_REJECTED",
       "mesh_messages": 0
     }
@@ -2411,6 +2491,11 @@
       "date": "2026-12-04",
       "status": "DNS_ERROR",
       "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "status": "DNS_ERROR",
+      "mesh_messages": 0
     }
   ],
   "portugal-iot": [
@@ -2551,6 +2636,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "TCP_TIMEOUT",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "TCP_TIMEOUT",
       "mesh_messages": 0
     }
@@ -2695,6 +2785,11 @@
       "date": "2026-12-04",
       "status": "SUBSCRIBE_DENIED",
       "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "status": "SUBSCRIBE_DENIED",
+      "mesh_messages": 0
     }
   ],
   "australia-sa": [
@@ -2835,6 +2930,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "SUBSCRIBE_DENIED",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "SUBSCRIBE_DENIED",
       "mesh_messages": 0
     }
@@ -2979,6 +3079,11 @@
       "date": "2026-12-04",
       "status": "DNS_ERROR",
       "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "status": "DNS_ERROR",
+      "mesh_messages": 0
     }
   ],
   "netherlands-meshtnet": [
@@ -3119,6 +3224,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "DNS_ERROR",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "DNS_ERROR",
       "mesh_messages": 0
     }
@@ -3263,6 +3373,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 19
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 2
     }
   ],
   "northern-michigan": [
@@ -3403,6 +3518,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "IDLE",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "IDLE",
       "mesh_messages": 0
     }
@@ -3547,6 +3667,11 @@
       "date": "2026-12-04",
       "status": "IDLE",
       "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "status": "IDLE",
+      "mesh_messages": 0
     }
   ],
   "rrmesh": [
@@ -3687,6 +3812,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "DNS_ERROR",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "DNS_ERROR",
       "mesh_messages": 0
     }
@@ -3831,6 +3961,11 @@
       "date": "2026-12-04",
       "status": "IDLE",
       "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "status": "IDLE",
+      "mesh_messages": 0
     }
   ],
   "armenia": [
@@ -3973,6 +4108,11 @@
       "date": "2026-12-04",
       "status": "IDLE",
       "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 2
     }
   ],
   "loraitalia": [
@@ -4113,6 +4253,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "SUBSCRIBE_DENIED",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "SUBSCRIBE_DENIED",
       "mesh_messages": 0
     }
@@ -4257,6 +4402,11 @@
       "date": "2026-12-04",
       "status": "IDLE",
       "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "status": "IDLE",
+      "mesh_messages": 0
     }
   ],
   "neomesh": [
@@ -4397,6 +4547,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "IDLE",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "IDLE",
       "mesh_messages": 0
     }
@@ -4541,6 +4696,11 @@
       "date": "2026-12-04",
       "status": "TCP_TIMEOUT",
       "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 3
     }
   ],
   "sweden": [
@@ -4683,6 +4843,11 @@
       "date": "2026-12-04",
       "status": "LIVE_MESH_TOPIC",
       "mesh_messages": 1
+    },
+    {
+      "date": "2026-12-05",
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 4
     }
   ],
   "nashville": [
@@ -4823,6 +4988,11 @@
     },
     {
       "date": "2026-12-04",
+      "status": "IDLE",
+      "mesh_messages": 0
+    },
+    {
+      "date": "2026-12-05",
       "status": "IDLE",
       "mesh_messages": 0
     }
