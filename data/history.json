@@ -192,8 +192,8 @@
     },
     {
       "date": "2026-12-16",
-      "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 5
+      "status": "IDLE",
+      "mesh_messages": 0
     }
   ],
   "south-carolina": [
@@ -389,8 +389,8 @@
     },
     {
       "date": "2026-12-16",
-      "status": "IDLE",
-      "mesh_messages": 0
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 2
     }
   ],
   "chicago": [
@@ -587,7 +587,7 @@
     {
       "date": "2026-12-16",
       "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 13
+      "mesh_messages": 3
     }
   ],
   "poland-loranet": [
@@ -784,7 +784,7 @@
     {
       "date": "2026-12-16",
       "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 253
+      "mesh_messages": 341
     }
   ],
   "czech": [
@@ -980,8 +980,8 @@
     },
     {
       "date": "2026-12-16",
-      "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 1
+      "status": "IDLE",
+      "mesh_messages": 0
     }
   ],
   "germany-sh": [
@@ -1178,7 +1178,7 @@
     {
       "date": "2026-12-16",
       "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 1
+      "mesh_messages": 2
     }
   ],
   "st-louis": [
@@ -1375,7 +1375,7 @@
     {
       "date": "2026-12-16",
       "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 4
+      "mesh_messages": 20
     }
   ],
   "romania": [
@@ -1966,7 +1966,7 @@
     {
       "date": "2026-12-16",
       "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 30
+      "mesh_messages": 35
     }
   ],
   "germany-nrw": [
@@ -2360,7 +2360,7 @@
     {
       "date": "2026-12-16",
       "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 2
+      "mesh_messages": 1
     }
   ],
   "bulgaria-motaba": [
@@ -2556,8 +2556,8 @@
     },
     {
       "date": "2026-12-16",
-      "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 3
+      "status": "IDLE",
+      "mesh_messages": 0
     }
   ],
   "spain": [
@@ -4526,8 +4526,8 @@
     },
     {
       "date": "2026-12-16",
-      "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 16
+      "status": "LIVE_OTHER",
+      "mesh_messages": 0
     }
   ],
   "northern-michigan": [
@@ -5117,7 +5117,7 @@
     },
     {
       "date": "2026-12-16",
-      "status": "TCP_TIMEOUT",
+      "status": "IDLE",
       "mesh_messages": 0
     }
   ],
@@ -5511,8 +5511,8 @@
     },
     {
       "date": "2026-12-16",
-      "status": "IDLE",
-      "mesh_messages": 0
+      "status": "LIVE_MESH_TOPIC",
+      "mesh_messages": 3
     }
   ],
   "loraitalia": [
@@ -6300,7 +6300,7 @@
     {
       "date": "2026-12-16",
       "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 3
+      "mesh_messages": 2
     }
   ],
   "sweden": [
@@ -6497,7 +6497,7 @@
     {
       "date": "2026-12-16",
       "status": "LIVE_MESH_TOPIC",
-      "mesh_messages": 6
+      "mesh_messages": 10
     }
   ],
   "nashville": [
