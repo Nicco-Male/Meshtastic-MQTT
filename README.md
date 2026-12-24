@@ -36,11 +36,11 @@ The table below is generated automatically from the registry and latest daily ob
 | BG | `meshqtt.motaba.net:1883` | `msh/Bulgaria/#` | **LIVE · MESH** | 100% |
 | CL | `mqtt.meshchile.cl:1883` | `msh/CL/#` | **LIVE · MESH** | 80% |
 | CN | `mqtt.mess.host:1883` | `msh/CN/#` | **DNS ERROR** | 0% |
-| CO | `mqtt.meshcolombia.co:1883` | `msh/CO/#` | **LIVE · MESH** | 100% |
-| CZ | `mqtt.aperturelab.cz:1883` | `msh/CZ/#` | **LIVE · MESH** | 100% |
+| CO | `mqtt.meshcolombia.co:1883` | `msh/CO/#` | **ONLINE / IDLE** | 100% |
+| CZ | `mqtt.aperturelab.cz:1883` | `msh/CZ/#` | **ONLINE / IDLE** | 100% |
 | DE | `nrw.iot-root.de:1883` | `msh/#` | **ONLINE / IDLE** | 100% |
 | DE | `mqtt.mesh-sh.de:1883` | `msh/EU_868/DE/S-H/#` | **ONLINE / IDLE** | 100% |
-| ES | `mqtt.mesh.comunidadeozulo.org:1883` | `msh/EU_868/#` | **TCP TIMEOUT** | 93% |
+| ES | `mqtt.mesh.comunidadeozulo.org:1883` | `msh/EU_868/#` | **LIVE · MESH** | 93% |
 | ES | `mqtt.meshtastic.es:1883` | `msh/EU_868/#` | **ACCESS DENIED** | 0% |
 | GB | `mqtt.cumbriacq.com:1883` | `msh/EU_868/#` | **TCP TIMEOUT** | 0% |
 | HR | `mqtt.cromesh.eu:1883` | `msh/EU_868/9A/#` | **LIVE · MESH** | 100% |
@@ -56,13 +56,13 @@ The table below is generated automatically from the registry and latest daily ob
 | US | `mqtt.csramsh.net:1883` | `msh/US/GA/csramsh/#` | **LIVE · MESH** | 97% |
 | US | `mqtt.ctmesh.org:1883` | `msh/US/CT/#` | **ONLINE / IDLE** | 100% |
 | US | `mqtt.chimesh.org:1883` | `msh/US/IL/Chi/#` | **LIVE / OTHER** | 97% |
-| US | `mqtt.meshstl.org:1883` | `msh/US/MeshSTL/#` | **ONLINE / IDLE** | 100% |
+| US | `mqtt.meshstl.org:1883` | `msh/US/MeshSTL/#` | **LIVE · MESH** | 100% |
 | US | `mqtt.neomesh.org:1883` | `msh/#` | **ONLINE / IDLE** | 100% |
 | US | `mqtt.nyme.sh:1883` | `msh/US/NY/#` | **ONLINE / IDLE** | 100% |
 | US | `mqtt.nashme.sh:1883` | `msh/#` | **ONLINE / IDLE** | 100% |
 | US | `mqtt.northernmichmesh.org:8883` | `msh/US/MI/NMI/#` | **ONLINE / IDLE** | 100% |
-| US | `mqtt.rrmesh.net:1883` | `msh/#` | **ONLINE / IDLE** | 30% |
-| US | `mqtt.scmesh.us:1883` | `msh/US/SC/#` | **LIVE · MESH** | 100% |
+| US | `mqtt.rrmesh.net:1883` | `msh/#` | **ONLINE / IDLE** | 33% |
+| US | `mqtt.scmesh.us:1883` | `msh/US/SC/#` | **ONLINE / IDLE** | 100% |
 | US | `mqtt.socalmesh.org:1883` | `msh/US/CA/socalmesh/#` | **LIVE · MESH** | 100% |
 <!-- STATUS_TABLE_END -->
 
