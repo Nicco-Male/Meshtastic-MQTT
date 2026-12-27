@@ -30,11 +30,11 @@ The table below is generated automatically from the registry and latest daily ob
 <!-- STATUS_TABLE_START -->
 | Country | Broker | Topic | Status | Last 30 checks |
 |---|---|---|---|---|
-| AM | `mqtt.msh.am:1883` | `msh/#` | **LIVE · MESH** | 100% |
+| AM | `mqtt.msh.am:1883` | `msh/#` | **ONLINE / IDLE** | 100% |
 | AU | `mqtt.peeringsa.net:1883` | `msh/ANZ/SA/#` | **SUBSCRIBE DENIED** | 0% |
 | BG | `bgmesh.swat-bg.org:1883` | `msh/#` | **SUBSCRIBE DENIED** | 0% |
 | BG | `meshqtt.motaba.net:1883` | `msh/Bulgaria/#` | **LIVE · MESH** | 100% |
-| CL | `mqtt.meshchile.cl:1883` | `msh/CL/#` | **LIVE · MESH** | 80% |
+| CL | `mqtt.meshchile.cl:1883` | `msh/CL/#` | **LIVE · MESH** | 83% |
 | CN | `mqtt.mess.host:1883` | `msh/CN/#` | **DNS ERROR** | 0% |
 | CO | `mqtt.meshcolombia.co:1883` | `msh/CO/#` | **LIVE · MESH** | 100% |
 | CZ | `mqtt.aperturelab.cz:1883` | `msh/CZ/#` | **LIVE · MESH** | 100% |
@@ -61,7 +61,7 @@ The table below is generated automatically from the registry and latest daily ob
 | US | `mqtt.nyme.sh:1883` | `msh/US/NY/#` | **ONLINE / IDLE** | 100% |
 | US | `mqtt.nashme.sh:1883` | `msh/#` | **ONLINE / IDLE** | 100% |
 | US | `mqtt.northernmichmesh.org:8883` | `msh/US/MI/NMI/#` | **ONLINE / IDLE** | 97% |
-| US | `mqtt.rrmesh.net:1883` | `msh/#` | **ONLINE / IDLE** | 40% |
+| US | `mqtt.rrmesh.net:1883` | `msh/#` | **ONLINE / IDLE** | 43% |
 | US | `mqtt.scmesh.us:1883` | `msh/US/SC/#` | **LIVE · MESH** | 100% |
 | US | `mqtt.socalmesh.org:1883` | `msh/US/CA/socalmesh/#` | **LIVE · MESH** | 100% |
 <!-- STATUS_TABLE_END -->
