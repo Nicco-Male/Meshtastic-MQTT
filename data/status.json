@@ -1,76 +1,76 @@
 {
-  "checked_at": "2026-12-28T14:19:50+00:00",
+  "checked_at": "2026-12-29T13:32:55+00:00",
   "probe_location": "GitHub Actions ubuntu-latest",
   "results": {
     "colombia": {
-      "status": "LIVE_MESH_TOPIC",
-      "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 2,
+      "status": "IDLE",
+      "detail": "SUBACK accepted; no non-retained PUBLISH observed",
+      "mesh_messages": 0,
       "other_messages": 0,
       "retained_messages": 4,
       "last_live_at": "2026-12-28T14:19:59+00:00",
-      "duration_ms": 25091,
-      "checked_at": "2026-12-28T14:19:50+00:00"
+      "duration_ms": 25074,
+      "checked_at": "2026-12-29T13:32:55+00:00"
     },
     "south-carolina": {
       "status": "LIVE_MESH_TOPIC",
       "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 3,
+      "mesh_messages": 2,
       "other_messages": 0,
       "retained_messages": 1,
-      "last_live_at": "2026-12-28T14:20:05+00:00",
-      "duration_ms": 25142,
-      "checked_at": "2026-12-28T14:19:50+00:00"
+      "last_live_at": "2026-12-29T13:33:18+00:00",
+      "duration_ms": 25103,
+      "checked_at": "2026-12-29T13:32:55+00:00"
     },
     "chicago": {
       "status": "LIVE_MESH_TOPIC",
       "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 1,
+      "mesh_messages": 2,
       "other_messages": 0,
       "retained_messages": 3,
-      "last_live_at": "2026-12-28T14:20:13+00:00",
+      "last_live_at": "2026-12-29T13:33:14+00:00",
       "duration_ms": 25297,
-      "checked_at": "2026-12-28T14:19:50+00:00"
+      "checked_at": "2026-12-29T13:32:55+00:00"
     },
     "poland-loranet": {
       "status": "LIVE_MESH_TOPIC",
       "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 144,
-      "other_messages": 8,
+      "mesh_messages": 163,
+      "other_messages": 7,
       "retained_messages": 0,
-      "last_live_at": "2026-12-28T14:20:16+00:00",
-      "duration_ms": 25588,
-      "checked_at": "2026-12-28T14:19:50+00:00"
+      "last_live_at": "2026-12-29T13:33:20+00:00",
+      "duration_ms": 25427,
+      "checked_at": "2026-12-29T13:32:55+00:00"
     },
     "czech": {
-      "status": "LIVE_MESH_TOPIC",
-      "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 11,
+      "status": "IDLE",
+      "detail": "SUBACK accepted; no non-retained PUBLISH observed",
+      "mesh_messages": 0,
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": "2026-12-28T14:20:01+00:00",
-      "duration_ms": 25557,
-      "checked_at": "2026-12-28T14:19:50+00:00"
+      "duration_ms": 25582,
+      "checked_at": "2026-12-29T13:32:55+00:00"
     },
     "germany-sh": {
-      "status": "LIVE_MESH_TOPIC",
-      "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 1,
+      "status": "IDLE",
+      "detail": "SUBACK accepted; no non-retained PUBLISH observed",
+      "mesh_messages": 0,
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": "2026-12-28T14:20:09+00:00",
-      "duration_ms": 25608,
-      "checked_at": "2026-12-28T14:19:50+00:00"
+      "duration_ms": 25694,
+      "checked_at": "2026-12-29T13:32:55+00:00"
     },
     "st-louis": {
       "status": "LIVE_MESH_TOPIC",
       "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 12,
-      "other_messages": 0,
+      "mesh_messages": 6,
+      "other_messages": 2,
       "retained_messages": 2,
-      "last_live_at": "2026-12-28T14:20:37+00:00",
-      "duration_ms": 25172,
-      "checked_at": "2026-12-28T14:20:15+00:00"
+      "last_live_at": "2026-12-29T13:33:43+00:00",
+      "duration_ms": 25223,
+      "checked_at": "2026-12-29T13:33:20+00:00"
     },
     "romania": {
       "status": "IDLE",
@@ -79,8 +79,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": "2026-11-25T15:37:59+00:00",
-      "duration_ms": 25586,
-      "checked_at": "2026-12-28T14:20:15+00:00"
+      "duration_ms": 25571,
+      "checked_at": "2026-12-29T13:33:20+00:00"
     },
     "ctmesh": {
       "status": "IDLE",
@@ -89,48 +89,48 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 25240,
-      "checked_at": "2026-12-28T14:20:16+00:00"
+      "duration_ms": 25137,
+      "checked_at": "2026-12-29T13:33:21+00:00"
     },
     "socal": {
       "status": "LIVE_MESH_TOPIC",
       "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 2,
-      "other_messages": 2,
+      "mesh_messages": 1,
+      "other_messages": 0,
       "retained_messages": 5,
-      "last_live_at": "2026-12-28T14:20:40+00:00",
-      "duration_ms": 25341,
-      "checked_at": "2026-12-28T14:20:16+00:00"
+      "last_live_at": "2026-12-29T13:33:21+00:00",
+      "duration_ms": 25348,
+      "checked_at": "2026-12-29T13:33:20+00:00"
     },
     "germany-nrw": {
-      "status": "LIVE_MESH_TOPIC",
-      "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 1,
+      "status": "IDLE",
+      "detail": "SUBACK accepted; no non-retained PUBLISH observed",
+      "mesh_messages": 0,
       "other_messages": 0,
       "retained_messages": 519,
       "last_live_at": "2026-12-28T14:21:00+00:00",
-      "duration_ms": 25683,
-      "checked_at": "2026-12-28T14:20:41+00:00"
+      "duration_ms": 25476,
+      "checked_at": "2026-12-29T13:33:46+00:00"
     },
     "galicia": {
       "status": "LIVE_MESH_TOPIC",
       "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 1,
+      "mesh_messages": 2,
       "other_messages": 0,
       "retained_messages": 0,
-      "last_live_at": "2026-12-28T14:20:22+00:00",
-      "duration_ms": 25841,
-      "checked_at": "2026-12-28T14:20:16+00:00"
+      "last_live_at": "2026-12-29T13:33:27+00:00",
+      "duration_ms": 25764,
+      "checked_at": "2026-12-29T13:33:21+00:00"
     },
     "bulgaria-motaba": {
       "status": "LIVE_MESH_TOPIC",
       "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 1,
-      "other_messages": 0,
+      "mesh_messages": 4,
+      "other_messages": 6,
       "retained_messages": 0,
-      "last_live_at": "2026-12-28T14:20:22+00:00",
-      "duration_ms": 25358,
-      "checked_at": "2026-12-28T14:20:16+00:00"
+      "last_live_at": "2026-12-29T13:33:43+00:00",
+      "duration_ms": 25322,
+      "checked_at": "2026-12-29T13:33:21+00:00"
     },
     "spain": {
       "status": "AUTH_REJECTED",
@@ -139,8 +139,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 1321,
-      "checked_at": "2026-12-28T14:20:47+00:00"
+      "duration_ms": 1325,
+      "checked_at": "2026-12-29T13:33:51+00:00"
     },
     "cumbria": {
       "status": "TCP_TIMEOUT",
@@ -149,8 +149,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 5073,
-      "checked_at": "2026-12-28T14:20:42+00:00"
+      "duration_ms": 5036,
+      "checked_at": "2026-12-29T13:33:46+00:00"
     },
     "portugal": {
       "status": "AUTH_REJECTED",
@@ -159,8 +159,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 560,
-      "checked_at": "2026-12-28T14:20:48+00:00"
+      "duration_ms": 646,
+      "checked_at": "2026-12-29T13:33:53+00:00"
     },
     "china-mess": {
       "status": "DNS_ERROR",
@@ -169,8 +169,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 106,
-      "checked_at": "2026-12-28T14:20:54+00:00"
+      "duration_ms": 133,
+      "checked_at": "2026-12-29T13:33:59+00:00"
     },
     "portugal-iot": {
       "status": "TCP_TIMEOUT",
@@ -179,8 +179,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 5285,
-      "checked_at": "2026-12-28T14:20:49+00:00"
+      "duration_ms": 5287,
+      "checked_at": "2026-12-29T13:33:53+00:00"
     },
     "bulgaria-bgmesh": {
       "status": "SUBSCRIBE_DENIED",
@@ -189,8 +189,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 659,
-      "checked_at": "2026-12-28T14:21:06+00:00"
+      "duration_ms": 621,
+      "checked_at": "2026-12-29T13:34:11+00:00"
     },
     "australia-sa": {
       "status": "SUBSCRIBE_DENIED",
@@ -199,8 +199,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 702,
-      "checked_at": "2026-12-28T14:21:06+00:00"
+      "duration_ms": 706,
+      "checked_at": "2026-12-29T13:34:11+00:00"
     },
     "netherlands-meshnet": {
       "status": "DNS_ERROR",
@@ -209,8 +209,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 30,
-      "checked_at": "2026-12-28T14:21:06+00:00"
+      "duration_ms": 21,
+      "checked_at": "2026-12-29T13:34:11+00:00"
     },
     "netherlands-meshtnet": {
       "status": "DNS_ERROR",
@@ -219,18 +219,18 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 29,
-      "checked_at": "2026-12-28T14:21:06+00:00"
+      "duration_ms": 22,
+      "checked_at": "2026-12-29T13:34:11+00:00"
     },
     "cromesh": {
       "status": "LIVE_MESH_TOPIC",
       "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 12,
+      "mesh_messages": 5,
       "other_messages": 0,
       "retained_messages": 6,
-      "last_live_at": "2026-12-28T14:21:01+00:00",
-      "duration_ms": 25316,
-      "checked_at": "2026-12-28T14:20:41+00:00"
+      "last_live_at": "2026-12-29T13:34:11+00:00",
+      "duration_ms": 25310,
+      "checked_at": "2026-12-29T13:33:45+00:00"
     },
     "northern-michigan": {
       "status": "IDLE",
@@ -239,8 +239,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": "2026-12-13T19:57:59+00:00",
-      "duration_ms": 25347,
-      "checked_at": "2026-12-28T14:20:41+00:00"
+      "duration_ms": 25198,
+      "checked_at": "2026-12-29T13:33:46+00:00"
     },
     "new-york": {
       "status": "IDLE",
@@ -249,8 +249,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 25233,
-      "checked_at": "2026-12-28T14:20:41+00:00"
+      "duration_ms": 25133,
+      "checked_at": "2026-12-29T13:33:46+00:00"
     },
     "rrmesh": {
       "status": "IDLE",
@@ -259,18 +259,18 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 25257,
-      "checked_at": "2026-12-28T14:20:41+00:00"
+      "duration_ms": 25253,
+      "checked_at": "2026-12-29T13:33:46+00:00"
     },
     "georgia-csra": {
-      "status": "IDLE",
-      "detail": "SUBACK accepted; no non-retained PUBLISH observed",
-      "mesh_messages": 0,
+      "status": "LIVE_MESH_TOPIC",
+      "detail": "Non-retained msh/.../2/e/... PUBLISH received",
+      "mesh_messages": 2,
       "other_messages": 0,
       "retained_messages": 0,
-      "last_live_at": "2026-12-24T12:30:33+00:00",
-      "duration_ms": 25803,
-      "checked_at": "2026-12-28T14:20:54+00:00"
+      "last_live_at": "2026-12-29T13:34:14+00:00",
+      "duration_ms": 25623,
+      "checked_at": "2026-12-29T13:33:59+00:00"
     },
     "armenia": {
       "status": "IDLE",
@@ -279,8 +279,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": "2026-12-26T11:43:20+00:00",
-      "duration_ms": 25633,
-      "checked_at": "2026-12-28T14:21:06+00:00"
+      "duration_ms": 25532,
+      "checked_at": "2026-12-29T13:34:11+00:00"
     },
     "loraitalia": {
       "status": "SUBSCRIBE_DENIED",
@@ -289,8 +289,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 994,
-      "checked_at": "2026-12-28T14:21:32+00:00"
+      "duration_ms": 758,
+      "checked_at": "2026-12-29T13:34:37+00:00"
     },
     "slovenia": {
       "status": "IDLE",
@@ -299,8 +299,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 25447,
-      "checked_at": "2026-12-28T14:21:06+00:00"
+      "duration_ms": 25449,
+      "checked_at": "2026-12-29T13:34:11+00:00"
     },
     "neomesh": {
       "status": "IDLE",
@@ -309,8 +309,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 25123,
-      "checked_at": "2026-12-28T14:21:07+00:00"
+      "duration_ms": 25044,
+      "checked_at": "2026-12-29T13:34:12+00:00"
     },
     "chile": {
       "status": "LIVE_MESH_TOPIC",
@@ -318,19 +318,19 @@
       "mesh_messages": 6,
       "other_messages": 0,
       "retained_messages": 1,
-      "last_live_at": "2026-12-28T14:21:29+00:00",
-      "duration_ms": 25466,
-      "checked_at": "2026-12-28T14:21:07+00:00"
+      "last_live_at": "2026-12-29T13:34:35+00:00",
+      "duration_ms": 25551,
+      "checked_at": "2026-12-29T13:34:11+00:00"
     },
     "sweden": {
       "status": "LIVE_MESH_TOPIC",
       "detail": "Non-retained msh/.../2/e/... PUBLISH received",
-      "mesh_messages": 1,
-      "other_messages": 0,
+      "mesh_messages": 5,
+      "other_messages": 2,
       "retained_messages": 11,
-      "last_live_at": "2026-12-28T14:21:19+00:00",
-      "duration_ms": 25537,
-      "checked_at": "2026-12-28T14:21:06+00:00"
+      "last_live_at": "2026-12-29T13:34:31+00:00",
+      "duration_ms": 25544,
+      "checked_at": "2026-12-29T13:34:11+00:00"
     },
     "nashville": {
       "status": "IDLE",
@@ -339,8 +339,8 @@
       "other_messages": 0,
       "retained_messages": 0,
       "last_live_at": null,
-      "duration_ms": 25404,
-      "checked_at": "2026-12-28T14:21:20+00:00"
+      "duration_ms": 25265,
+      "checked_at": "2026-12-29T13:34:24+00:00"
     }
   }
 }
